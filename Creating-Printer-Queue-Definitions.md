@@ -1,10 +1,12 @@
 Creating your printer queue definitions is likely the biggest hurdle you'll face implementing Self Service Printer Installer. To help, you'll use the `generator.py` script to convert a CSV list of your printers into a usable JSON document, which is then injected into the master `printer-installer.py` script.
 
-## Creating Your Printer CSV List
+### Creating Your Printer CSV List
 
 If you're lucky, your organization already has some sort of listing or inventory of your networked printers. While a number of columns are _required_, the utility is flexible enough to allow you to add an unlimited number of attributes to each printer queue definition. These attributes can be used to filter the list of available queues presented to the end user (i.e. filter by location, color mode, manufacturer, etc).
 
 Use whatever data you already have as a starting point!
+
+#### Required Fields
 
 Your inventory CSV **must** contain the following fields (specified as headers):
 
@@ -19,7 +21,15 @@ Your inventory CSV **must** contain the following fields (specified as headers):
 - **Location**: The physical location of the printer, as you want it to appear in Printers & Scanners.
 - **Options**: A comma-separated list of printer options specified in `key=value` pairs, for example: `APOptionalDuplexer=True,printer-is-shared=false`. See (TODO: Determining Printer Options)
 
-## Example Files
+#### Additional / Filter Fields
+
+Beyond the required fields, your printer inventory CSV can contain any number of additional attributes about each printer. Just create additional columns with a named header and go to town!
+
+This is useful if you choose to implement filtering functionality. For instance, add a "Building" field and populate each row with the name of the building where the printer resides. You can then set up a JAMF policy for each building on your campus, scoped to the users in that building, so that **Self Service Printer Installer** displays only the printers available in a user's building. Or, add a "ColorPrinting" field with "True" or "False" values for each printer – now you can display _only_ color printers. The sky's the limit.
+
+Note: Currently only a single filter is supported when running the installer script.
+
+### Example Files
 
 An example `printers.csv` is found in the `examples/` directory. You can run a test by executing:
 

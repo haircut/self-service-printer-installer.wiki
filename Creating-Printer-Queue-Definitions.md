@@ -18,3 +18,9 @@ Your inventory CSV **must** contain the following fields (specified as headers):
 - **DriverTrigger**: A 'custom trigger' to call a JAMF policy which installs printer drivers. If the "Driver" field is not blank and the specified driver is not found on the client system, the script will run `jamf policy -event [DriverTrigger]`. You'll need to set up appropriate policies on your JSS to install the required software.
 - **Location**: The physical location of the printer, as you want it to appear in Printers & Scanners.
 - **Options**: A comma-separated list of printer options specified in `key=value` pairs, for example: `APOptionalDuplexer=True,printer-is-shared=false`. See (TODO: Determining Printer Options)
+
+## Example Files
+
+An example `printers.csv` is found in the `examples/` directory. You can run a test by executing:
+
+    python generator.py examples/printers.csv

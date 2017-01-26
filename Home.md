@@ -1,4 +1,4 @@
-**Self Service Printer Installer** is a collection of scripts aimed at helping you create a simple solution for your users (and technicians!) to install networked printer queues on their Macs via JAMF Self Service. While Apple's GUI found in System Preferences is great, but requires a bit of knowledge to properly configure a networked printer. Selecting the correct driver, specifying the appropriate options – lots of potential points of failure. And your users want to _print_, not learn about the difference between "Paper Size" and "Imageable Area"!
+**Self Service Printer Installer** is a collection of scripts aimed at helping you create a simple solution for your users (and technicians!) to install networked printer queues on their Macs via JAMF Self Service. While Apple's GUI found in System Preferences is great, it requires a bit of knowledge to properly configure a networked printer. Selecting the correct driver, specifying the appropriate options – lots of potential points of failure. And your users want to _print_, not learn about the difference between "Paper Size" and "Imageable Area"!
 
 ### Why?
 

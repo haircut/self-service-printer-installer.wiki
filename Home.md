@@ -18,7 +18,7 @@ Plus there's the question of scale. If you work in a large organization, do you 
 - [x] Allows you to specify a default driver, such as "Generic PostScript", for printers not requiring a vendor driver.
 - [x] Allows you to "pre-select" a queue for installation by specifying a queue name as a JAMF policy argument – don't repeat yourself by maintaining multiple scripts!
 - [x] Allows you to filter based on any printer configuration "attribute" to tailor the list of available printers to a desired user scope; i.e. only show the printers physically located in the building where a user works, or only display printers with color printing capabilities.
-- [] ...plus more to come.
+- [ ] ...plus more to come.
 
 ### Getting Started
 

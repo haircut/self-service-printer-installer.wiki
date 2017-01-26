@@ -4,7 +4,7 @@
 
 "But doesn't JAMF provide the ability to upload your printer configurations to the JSS, then deploy them via policy?"
 
-Of course. Unfortunately, many administrators note inconsistent behavior with JAMF's queue mapping functionality. Sometimes the wrong driver is used or incorrect defaults are applied. Additionally, you must first add the queue to your own Mac, then import each one using Casper Admin.
+Of course. Unfortunately, many administrators note inconsistent behavior with JAMF's queue mapping functionality. Sometimes the wrong driver is used or incorrect defaults are applied. Additionally, you must first add every queue to your own Mac, then import each one using Casper Admin.
 
 Plus there's the question of scale. If you work in a large organization, do you really want to maintain potentially _hundreds_ of JAMF policies just for your printer fleet?
 

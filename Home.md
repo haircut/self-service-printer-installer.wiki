@@ -6,7 +6,7 @@
 
 Of course. Unfortunately, many administrators note inconsistent behavior with JAMF's queue mapping functionality. Sometimes the wrong driver is used or incorrect defaults are applied. Additionally, you must first add every queue to your own Mac, then import each one using Casper Admin.
 
-Plus there's the question of scale. If you work in a large organization, do you really want to maintain potentially _hundreds_ of JAMF policies just for your printer fleet?
+Plus there's the question of scale. If you work in a large organization, do you really want to maintain potentially _hundreds_ of JAMF policies just each individual device in your printer fleet?
 
 **Self Service Printer Installer** offers an alternative. A single Python script holds all your printer configurations in a flexible, plaintext data format and enables your users to install a printer with just a few clicks, ensuring the correct drivers are used and default options specified.
 

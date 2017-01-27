@@ -28,6 +28,8 @@ Plus there's the question of scale. If you work in a large organization, do you 
 
 There's some legwork involved on the administrator's part, of course. Each environment and printer fleet is unique.
 
-Check out [Generating the Installer Script](https://github.com/haircut/self-service-printer-installer/wiki/Generating-the-Installer-Script) for a run-down on turning _your_ printer inventory into a working copy of **Self Service Printer Installer**.
-
-For details on organizing and maintaining the printer inventory CSV you'll need, see [Creating Printer Queue Definitions](https://github.com/haircut/self-service-printer-installer/wiki/Creating-Printer-Queue-Definitions).
+- [Creating Printer Queue Definitions](https://github.com/haircut/self-service-printer-installer/wiki/Creating-Printer-Queue-Definitions)
+- [Generating the Installer Script](https://github.com/haircut/self-service-printer-installer/wiki/Generating-the-Installer-Script)
+- [Add the Script to Your JSS](https://github.com/haircut/self-service-printer-installer/wiki/Add-the-Script-to-Your-JSS)
+- [Resolving the cocoaDialog Dependency](https://github.com/haircut/self-service-printer-installer/wiki/Resolving-the-cocoaDialog-Dependency)
+- [Create a Self Service Policy](https://github.com/haircut/self-service-printer-installer/wiki/Create-a-Self-Service-Policy)

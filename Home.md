@@ -10,6 +10,10 @@ Plus there's the question of scale. If you work in a large organization, do you 
 
 **Self Service Printer Installer** offers an alternative. A single Python script holds all your printer configurations in a flexible, plaintext data format and enables your users to install a printer with just a few clicks, ensuring the correct drivers are used and default options specified.
 
+![Self Service Example](https://haircut.keybase.pub/github/self-service-printer-installer/ss-example.png)
+
+![GUI Example](https://haircut.keybase.pub/github/self-service-printer-installer/gui-example.png)
+
 ### Details and Features
 
 - [x] Provides a simple, brand-able dropdown GUI for displaying a list of available printers.

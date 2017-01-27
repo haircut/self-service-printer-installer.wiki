@@ -20,7 +20,7 @@ Your inventory CSV **must** contain the following fields (specified as headers):
 - **Location**: The physical location of the printer, as you want it to appear in Printers & Scanners.
 - **Options**: A comma-separated list of printer options specified in `key=value` pairs, for example: `APOptionalDuplexer=True,printer-is-shared=false`. This field is required to be present, but may be left blank if you do not with to set any options. See (TODO: Determining Printer Options)
 
-#### Options Fields
+#### Optional Fields
 
 - **CUPSName**: The name of the print queue as known to CUPS. This can sometimes differ from the display name, but will usually be the same. I've included it better determine if a queue is already mapped on the client system. Specifically, if a queue hosted on a Window print server has been previously mapped through macOS's built-in GUI, CUPS will prepend the name with `SERVERHOSTNAME_`, i.e. `SERVERHOSTNAME_QUEUENAME`. 
 

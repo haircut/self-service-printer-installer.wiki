@@ -4,6 +4,7 @@
     - [Creating Printer Queue Definitions](https://github.com/haircut/self-service-printer-installer/wiki/Creating-Printer-Queue-Definitions)
     - [Generating the Installer Script](https://github.com/haircut/self-service-printer-installer/wiki/Generating-the-Installer-Script)
     - [Add the Script to Your JSS](https://github.com/haircut/self-service-printer-installer/wiki/Add-the-Script-to-Your-JSS)
+    - [Resolving the cocoaDialog Dependency](https://github.com/haircut/self-service-printer-installer/wiki/Resolving-the-cocoaDialog-Dependency)
     - [Create a Self Service Policy](https://github.com/haircut/self-service-printer-installer/wiki/Create-a-Self-Service-Policy)
 - Informational
     - [Changelog](https://github.com/haircut/self-service-printer-installer/blob/master/CHANGELOG.md)

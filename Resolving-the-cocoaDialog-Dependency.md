@@ -1,5 +1,7 @@
 [cocoaDialog](http://mstratman.github.io/cocoadialog/) is used – and required – to present GUI elements on your users' Macs. That means cocoaDialog will need to be installed at known location on each of your endpoints.
 
+> Note: This utility requires cocoaDialog version 3.0 (development). Using the 2.1.1 Stable branch will cause errors.
+
 ### Specifying the Location of the cocoaDialog Binary
 
 By default, `printer-installer.py` looks for cocoaDialog at `/Applications/cocoaDialog.app/Contents/MacOS/cocoaDialog`

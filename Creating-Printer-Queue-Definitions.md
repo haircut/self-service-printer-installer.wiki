@@ -17,7 +17,7 @@ Your inventory CSV **must** contain the following fields (specified as headers):
 - **Driver**: The full path to the driver as it should be installed on the client system (usually in `/Library/Printers/PPDs/Contents/Resources/`). Used to detect whether or not the driver is installed, as well as during the mapping operation. **Leave blank if no vendor driver is required to simply use the default 'Generic PostScript' driver.**
 - **DriverTrigger**: A 'custom trigger' to call a JAMF policy which installs printer drivers. If the "Driver" field is not blank and the specified driver is not found on the client system, the script will run `jamf policy -event [DriverTrigger]`. You'll need to set up appropriate policies on your JSS to install the required software.
 - **Location**: The physical location of the printer, as you want it to appear in Printers & Scanners.
-- **Options**: A comma-separated list of printer options specified in `key=value` pairs, for example: `APOptionalDuplexer=True,printer-is-shared=false`. This field is required to be present, but may be left blank if you do not with to set any options. See (TODO: Determining Printer Options)
+- **Options**: A space-separated list of printer options specified in `key=value` pairs, for example: `APOptionalDuplexer=True printer-is-shared=false`. These are simply `lpoptions` listed individually, as you might set via `lpoptions -p PRINTERNAME -o key=value`. This field is required to be present, but may be left blank if you do not with to set any options. See (TODO: Determining Printer Options)
 
 #### Optional Fields
 

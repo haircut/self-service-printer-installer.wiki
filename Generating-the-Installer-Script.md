@@ -3,13 +3,13 @@ In this repository's parent directory, you'll find `generator.py`. This script w
 ### Running `generator.py`
 
 1. Clone the repository `cd` into its parent directory
-2. Execute `python generator.py /path/to/printers.csv`, substituting the actual path to your printer CSV file
+2. Execute `python generator.py /path/to/config.json /path/to/printers.csv`, substituting the actual path to your printer CSV file
 
-> Note: The path to your printer inventory CSV file is a **required** argument.
+> Note: The paths to your config.json file and printer inventory CSV file are **required** arguments.
 
 The CSV will be read in, converted to a JSON document, saved as a JSON file to the `output/` directory for reference, then injected into a template Python script. This results in `printer-installer.py` being created (or updated) in the `output/` directory.
 
-> Note: If you run `printer-installer.py` locally to test, make sure you do so via sudo. The call to the `jamf` binary therein requires root privileges.
+> Note: If you run the generated `printer-installer.py` locally to test, make sure you do so via sudo. The call to the `jamf` binary therein requires root privileges.
 
 #### Excluding Printers
 
@@ -23,4 +23,4 @@ Simply create a plaintext file that lists the DisplayName attribute – one per 
 
 Pass the path of your exclusions file as a secondary argument when executing `generators.py`:
 
-    python generator.py /path/to/printers.csv /path/to/exclusions.txt
+    python generator.py /path/to/config.json /path/to/printers.csv /path/to/exclusions.txt

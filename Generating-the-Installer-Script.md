@@ -21,6 +21,6 @@ Simply create a plaintext file that lists the DisplayName attribute – one per 
     FinanceDeptCheckPrinter
     ExpensiveFoilEmbossedLetterheadPrinter
 
-Pass the path of your exclusions file as a secondary argument when executing `generators.py`:
+Pass the path of your exclusions file as a secondary argument when executing `generator.py`:
 
     python generator.py /path/to/config.json /path/to/printers.csv /path/to/exclusions.txt
